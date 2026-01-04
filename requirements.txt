@@ -1,0 +1,6 @@
+# 볼린저 밴드 트레이딩 시뮬레이터 의존성
+yfinance>=0.2.0
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.18.0
+streamlit>=1.29.0
